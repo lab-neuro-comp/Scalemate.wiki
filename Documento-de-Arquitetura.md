@@ -9,7 +9,7 @@ MVVM - Model-View-ViewModel
 
 ### Visão geral (deve ser completada depois da finalização do documento)
 
-## Objetivos arquiteturais e Restrições
+## 2. Objetivos arquiteturais e Restrições
 
  - Estruturação do time passagem de conhecimento, pequeno
  - Portabilidade
@@ -22,9 +22,12 @@ MVVM - Model-View-ViewModel
  - MANUTENIBILIDADE 
  - Utilização de arquitetura 
 
-## Visões da Arquitetura
+## 3. Visões da Arquitetura
 
-### Descrição das Histórias de Usuário
+### 3.1. Descrição das Histórias de Usuário
+
+[[img/use-case-diagram.png]]
+
 
 ### Visão Lógica
 *[This section describes the architecturally significant parts of the design model, such as its decomposition into subsystems and packages. And for each significant package, its decomposition into classes and class utilities. You should introduce architecturally significant classes and describe their responsibilities, as well as a few very important relationships, operations, and attributes.]*
@@ -43,6 +46,8 @@ MVVM - Model-View-ViewModel
 
 ##### Visão Geral
 
+Explicar o WPF e sua implementação padrão seguindo o MVVM
+[[img/mvvm-diagram.png]]
 [This subsection names and defines the various layers and their contents, the rules that govern the inclusion to a given layer, and the boundaries between layers. Include a component diagram that shows the relations between layers. ]
 
 ##### Camadas
