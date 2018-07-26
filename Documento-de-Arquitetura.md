@@ -6,9 +6,9 @@ Este documento tem como propósito apresentar a arquitetura a ser utilizada no p
 
 ### 1.1  Definições, acrônimos e abreviações
 
-MVVM - Model-View-ViewModel
-WPF - Windows Presentation Foundation
-MVC- Model-View-Controller
+* MVVM - Model-View-ViewModel
+* WPF - Windows Presentation Foundation
+* MVC- Model-View-Controller
 
 ## 2. Objetivos arquiteturais e Restrições
 
@@ -47,10 +47,11 @@ Nesta seção é apresentada de forma sucinta a lógica do sistema e suas princi
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lab-neuro-comp/Scalemate/img/package-diagram.png" width="400">
 </p>
-* Models: Nas classes modelo ficam armazenadas as regras de negócio e classes de domínio da aplicação;
-* Views: Neste pacote ficam armazenadas as views, implementadas em arquivos .xaml e as ViewModels que ficam responsáveis por manter a comunicação entre as Models e as Views
-* Resources: Neste pacote ficam arquivos de imagem e arquivos de localizações (.resx)
-* Data: Neste pacote fica a interface entre a persistência de dados e as classes modelo da aplicação.
+
+* **Models**: Nas classes modelo ficam armazenadas as regras de negócio e classes de domínio da aplicação;
+* **Views**: Neste pacote ficam armazenadas as views, implementadas em arquivos .xaml e as ViewModels que ficam responsáveis por manter a comunicação entre as Models e as Views
+* **Resources**: Neste pacote ficam arquivos de imagem e arquivos de localizações (.resx)
+* **Data**: Neste pacote fica a interface entre a persistência de dados e as classes modelo da aplicação.
 
 #### 3.2.2. Diagrama de Classes (subdividir de acordo com os pacotes)
 
@@ -58,15 +59,13 @@ Nesta seção é apresentada de forma sucinta a lógica do sistema e suas princi
 
 ##### 3.3.1. Visão Geral
 
-Explicar o WPF e sua implementação padrão seguindo o MVVM
-O MVVM é um padrão de arquitetura baseado em MVC
+A aplicação utiliza como base o WPF, um subsistema gráfico da Microsoft para criação de interfaces gráficas que pode ser utilizado para desenvolvimento Desktop. Entre a comunidade de desenvolvimento desta plataforma, é tida como padrão arquitetural principal o MVVM, que foi lançado pela Microsoft em conjunto com o WPF, que é baseado no também padrão MVC, onde existem camadas bem definidas com papéis a seguir. O diagrama abaixo simplifica as camadas que são utilizadas dentro deste tipo de aplicação.
+
 [[img/mvvm-diagram.png]]
-[This subsection names and defines the various layers and their contents, the rules that govern the inclusion to a given layer, and the boundaries between layers. Include a component diagram that shows the relations between layers. ]
-
-##### 3.3.2. Camadas
-
-[For each layer, include a subsection with its name, an enumeration of the subsystems located in the layer, and a component diagram.]
-
+* Data: Converte dados em arquivos json e csv e os persiste nos arquivos
+* Model:  Representa a camada de classes de domínio
+* ViewModel: responsável por fazer uma conversão da model para que seja mais facilmente apresentada e gerenciada. Esta camada gerencia comandos e não está relacionada a uma view especifica mas sim um dado em que esteja ligado (data binding) permitindo a atualização do seu estado instantânea.
+* View: É aquilo que apresentado, a interface de usuário.
 
 ## 3.4. Visão de Dados
 
