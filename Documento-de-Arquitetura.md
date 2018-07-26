@@ -7,6 +7,8 @@ Este documento tem como propósito apresentar a arquitetura a ser utilizada no p
 ### 1.1  Definições, acrônimos e abreviações
 
 MVVM - Model-View-ViewModel
+WPF - Windows Presentation Foundation
+MVC- Model-View-Controller
 
 ## 2. Objetivos arquiteturais e Restrições
 
@@ -20,45 +22,61 @@ Devem ser observados requisitos, objetivos de negócio e restrições de context
  - Aumentar a facilidade de manutenibilidade de código
  - Utilização de arquitetura bem definida e orientada para o time como um todo
 
+### 2.1. Versões das tecnologias utilizadas
+
+* Visual Studio 2017
+* .NET Framework 4.6.1
+
 ## 3. Visões da Arquitetura
 
 ### 3.1. Diagrama de Casos de Uso
 
 As principais histórias de usuário do sistema foram extraídas para o diagrama de caso de uso abaixo, que em alto nível de abstração as interações dos usuários com o sistema.
 
-[[img/use-case-diagram.png]]
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lab-neuro-comp/Scalemate/img/use-case-diagram.png" width="400">
+</p>
 
 
 ### 3.2. Visão Lógica
-*[This section describes the architecturally significant parts of the design model, such as its decomposition into subsystems and packages. And for each significant package, its decomposition into classes and class utilities. You should introduce architecturally significant classes and describe their responsibilities, as well as a few very important relationships, operations, and attributes.]*
+
+Nesta seção é apresentada de forma sucinta a lógica do sistema e suas principais relações dentro de pacotes e classes.
 
 #### 3.2.1. Diagrama de Pacotes
 
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lab-neuro-comp/Scalemate/img/package-diagram.png" width="400">
+</p>
+* Models: Nas classes modelo ficam armazenadas as regras de negócio e classes de domínio da aplicação;
+* Views: Neste pacote ficam armazenadas as views, implementadas em arquivos .xaml e as ViewModels que ficam responsáveis por manter a comunicação entre as Models e as Views
+* Resources: Neste pacote ficam arquivos de imagem e arquivos de localizações (.resx)
+* Data: Neste pacote fica a interface entre a persistência de dados e as classes modelo da aplicação.
+
 #### 3.2.2. Diagrama de Classes (subdividir de acordo com os pacotes)
 
-### 3.3. Visão de Processo
-#### 3.3.1. Diagrama de sequência
+## 3.3. Visão de Implementação
 
-*[This section describes the system's decomposition into lightweight processes (single threads of control) and heavyweight processes (groupings of lightweight processes). Organize the section by groups of processes that communicate or interact. Describe the main modes of communication between processes, such as message passing, interrupts, and rendezvous.]*
-
-
-## 3.4. Visão de Implementação
-
-##### 3.4.1. Visão Geral
+##### 3.3.1. Visão Geral
 
 Explicar o WPF e sua implementação padrão seguindo o MVVM
+O MVVM é um padrão de arquitetura baseado em MVC
 [[img/mvvm-diagram.png]]
 [This subsection names and defines the various layers and their contents, the rules that govern the inclusion to a given layer, and the boundaries between layers. Include a component diagram that shows the relations between layers. ]
 
-##### 3.4.2. Camadas
+##### 3.3.2. Camadas
 
 [For each layer, include a subsection with its name, an enumeration of the subsystems located in the layer, and a component diagram.]
 
 
-## 3.5. Visão de Dados
+## 3.4. Visão de Dados
 
-[Como eles vão ser persistidos, etc]
+Os dados serão persistidos por meio de arquivos locais, que serão armazenados em um sistema de pastas dentro do local onde a aplicação estiver executando. Os arquivos, serão de formato json e csv. A hierarquia das pastas será representada da seguinte forma:
+
+* assets
+  * scales
+  * results
 
 ## 4. Qualidade
 
-[A description of how the software architecture contributes to all capabilities (other than functionality) of the system: extensibility, reliability, portability, and so on. If these characteristics have special significance, for example safety, security or privacy implications, they should be clearly delineated.]
+Ficaram evidenciadas várias características da arquitetura. Entre elas, é importante destacar aquelas que reforçam requisitos de qualidades necessários para a entrega do produto.
+Utilizando o MVVM, o sistema será extensível, e poderá ser utilizado como uma unidade dentro de outros sistemas (TestPlatform). Poderá ser também mais confiável e facilmente portável para qualquer computador com Windows 7 ou superior.
