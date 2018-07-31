@@ -9,8 +9,6 @@ Este documento tem como propósito apresentar a arquitetura a ser utilizada no p
 * MVVM - Model-View-ViewModel
 * WPF - Windows Presentation Foundation
 * MVC- Model-View-Controller
-* [MaterialDesignInXAML](https://github.com/MaterialDesignInXAML/MaterialDesignInXamlToolkit)
-* [MahApps.Metro](https://github.com/MahApps/MahApps.Metro)
 
 ## 2. Objetivos arquiteturais e Restrições
 
@@ -28,6 +26,8 @@ Devem ser observados requisitos, objetivos de negócio e restrições de context
 
 * Visual Studio 2017
 * .NET Framework 4.6.1
+* [MaterialDesignInXAML](https://github.com/MaterialDesignInXAML/MaterialDesignInXamlToolkit)
+* [MahApps.Metro](https://github.com/MahApps/MahApps.Metro)
 
 ## 3. Visões da Arquitetura
 
