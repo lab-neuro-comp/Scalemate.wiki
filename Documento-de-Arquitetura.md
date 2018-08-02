@@ -26,6 +26,8 @@ Devem ser observados requisitos, objetivos de negócio e restrições de context
 
 * Visual Studio 2017
 * .NET Framework 4.6.1
+* [MaterialDesignInXAML](https://github.com/MaterialDesignInXAML/MaterialDesignInXamlToolkit)
+* [MahApps.Metro](https://github.com/MahApps/MahApps.Metro)
 
 ## 3. Visões da Arquitetura
 
