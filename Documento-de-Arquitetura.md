@@ -57,6 +57,10 @@ Nesta seção é apresentada de forma sucinta a lógica do sistema e suas princi
 
 #### 3.2.2. Diagrama de Classes (subdividir de acordo com os pacotes)
 
+##### 3.2.2.1 Diagrama de Classes das Models
+
+[[img/model-diagram.png]]
+
 ## 3.3. Visão de Implementação
 
 ##### 3.3.1. Visão Geral
