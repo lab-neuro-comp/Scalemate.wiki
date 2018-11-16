@@ -63,7 +63,7 @@ Nesta seção é apresentada de forma sucinta a lógica do sistema e suas princi
 
 ## 3.3. Visão de Implementação
 
-##### 3.3.1. Visão Geral
+##### 3.3.1. Visão Geral (WINFORMS)
 
 A aplicação utiliza como base o WPF, um subsistema gráfico da Microsoft para criação de interfaces gráficas que pode ser utilizado para desenvolvimento Desktop. Entre a comunidade de desenvolvimento desta plataforma, é tida como padrão arquitetural principal o MVVM, que foi lançado pela Microsoft em conjunto com o WPF, que é baseado no também padrão MVC, onde existem camadas bem definidas com papéis a seguir. O diagrama abaixo simplifica as camadas que são utilizadas dentro deste tipo de aplicação.
 
